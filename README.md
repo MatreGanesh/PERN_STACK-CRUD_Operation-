@@ -4,7 +4,6 @@ This is a Todo application that supports full CRUD operations (Create, Read, Upd
 
 ✨ Features
 User authentication (Login & Register)
-
 Secure authentication using HTTP cookies
 Create new todos
 View all todos for the logged-in user

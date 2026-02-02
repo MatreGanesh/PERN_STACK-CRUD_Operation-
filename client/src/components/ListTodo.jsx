@@ -9,7 +9,7 @@ export default function ListTodo() {
   //Get all todos
   const getTodos = async () => {
     try {
-      const response = await fetch("http://localhost:5000/todos");
+      const response = await fetch("http://localhost:5000/api/todo/todos");
       const jsonData = await response.json();
       setTodos(jsonData);
       // console.log(jsonData);
@@ -25,7 +25,7 @@ export default function ListTodo() {
   // Delete Todo function
   const deleteTodo = async (id) => {
     try {
-      await fetch(`http://localhost:5000/todos/${id}`, {
+      await fetch(`http://localhost:5000/api/todo/todos/${id}`, {
         method: "DELETE",
       });
 
